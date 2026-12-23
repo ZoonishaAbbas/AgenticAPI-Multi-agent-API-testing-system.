@@ -78,7 +78,7 @@ api_testing_agent/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/ZoonishaAbbas/AgenticAPI-Multi-agent-API-testing-system..git
 cd api_testing_agent
 ```
 
