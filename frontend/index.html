@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgenticAPI</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+
+    <aside class="sidebar">
+        <h2>AGENTIC<span>API</span></h2>
+        <p class="subtitle">AI Testing Platform</p>
+
+        <nav>
+            <a class="active" href="#">Dashboard</a>
+            <a href="#projects">Projects</a>
+            <a href="#history">Test History</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <span class="status-dot"></span>
+            System Ready
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header>
+            <div>
+                <h1>Dashboard</h1>
+                <p>Manage and monitor your API testing workflows.</p>
+            </div>
+
+            <span class="system-status">System Online</span>
+        </header>
+
+        <!-- Statistics -->
+        <section class="stats">
+
+            <div class="stat-card">
+                <p>Total Projects</p>
+                <h2 id="total-projects">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Total Test Runs</p>
+                <h2 id="total-runs">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Tests Passed</p>
+                <h2 id="total-passed">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Tests Failed</p>
+                <h2 id="total-failed">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Tests Unverified</p>
+                <h2 id="total-unverified">0</h2>
+            </div>
+
+        </section>
+
+        <!-- Projects -->
+        <section class="panel" id="projects">
+
+            <h2>API Projects</h2>
+            <p>Register and manage your API projects.</p>
+
+            <form id="project-form">
+
+                <input
+                    type="text"
+                    id="project-name"
+                    placeholder="Project name"
+                    minlength="2"
+                    maxlength="200"
+                    required
+                >
+
+                <input
+                    type="url"
+                    id="base-url"
+                    placeholder="API Base URL (https://example.com)"
+                    required
+                >
+
+                <textarea
+                    id="openapi-spec"
+                    placeholder="Paste your OpenAPI JSON specification here..."
+                    rows="7"
+                    required
+                ></textarea>
+
+                <button type="submit">
+                    Add API Project
+                </button>
+
+                <p id="form-message"></p>
+
+            </form>
+
+            <div id="project-list">
+                Loading projects...
+            </div>
+
+        </section>
+
+        <!-- Test History -->
+        <section class="panel" id="history">
+
+            <h2>Recent Test Runs</h2>
+
+            <div id="test-history">
+                Loading test history...
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="/static/js/app.js"></script>
+
+</body>
+</html>
+
