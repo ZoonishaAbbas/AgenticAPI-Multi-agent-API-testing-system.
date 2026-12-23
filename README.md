@@ -2,7 +2,7 @@
 
 An intelligent API testing platform that uses multiple AI agents to discover API endpoints, plan test scenarios, generate test cases, execute API requests, and analyze results.
 
-![Uploading image.png…]()
+![AgenticAPI Dashboard](screenshots/dashboard.png)
 
 
 ## Features
